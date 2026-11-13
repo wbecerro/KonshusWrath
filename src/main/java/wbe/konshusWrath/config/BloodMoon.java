@@ -32,6 +32,19 @@ public class BloodMoon {
 
     private String bossbar;
 
+    private double fishingItemChance;
+    private double fishingCreatureChance;
+    private double fishingDoubleChance;
+    private double woodcuttingItemChance;
+    private double woodcuttingCreatureChance;
+    private double woodcuttingDoubleChance;
+    private double miningGemChance;
+    private double miningDoubleChance;
+    private double farmingFoodChance;
+    private double farmingDoubleChance;
+    private double excavationRuneChance;
+    private double excavationDoubleChance;
+
     private HashMap<MythicMob, Integer> mobs;
 
     private int totalWeight;
@@ -165,6 +178,102 @@ public class BloodMoon {
 
     public void setTotalWeight(int totalWeight) {
         this.totalWeight = totalWeight;
+    }
+
+    public double getFishingItemChance() {
+        return fishingItemChance;
+    }
+
+    public void setFishingItemChance(double fishingItemChance) {
+        this.fishingItemChance = fishingItemChance;
+    }
+
+    public double getFishingCreatureChance() {
+        return fishingCreatureChance;
+    }
+
+    public void setFishingCreatureChance(double fishingCreatureChance) {
+        this.fishingCreatureChance = fishingCreatureChance;
+    }
+
+    public double getFishingDoubleChance() {
+        return fishingDoubleChance;
+    }
+
+    public void setFishingDoubleChance(double fishingDoubleChance) {
+        this.fishingDoubleChance = fishingDoubleChance;
+    }
+
+    public double getWoodcuttingItemChance() {
+        return woodcuttingItemChance;
+    }
+
+    public void setWoodcuttingItemChance(double woodcuttingItemChance) {
+        this.woodcuttingItemChance = woodcuttingItemChance;
+    }
+
+    public double getWoodcuttingCreatureChance() {
+        return woodcuttingCreatureChance;
+    }
+
+    public void setWoodcuttingCreatureChance(double woodcuttingCreatureChance) {
+        this.woodcuttingCreatureChance = woodcuttingCreatureChance;
+    }
+
+    public double getWoodcuttingDoubleChance() {
+        return woodcuttingDoubleChance;
+    }
+
+    public void setWoodcuttingDoubleChance(double woodcuttingDoubleChance) {
+        this.woodcuttingDoubleChance = woodcuttingDoubleChance;
+    }
+
+    public double getMiningGemChance() {
+        return miningGemChance;
+    }
+
+    public void setMiningGemChance(double miningGemChance) {
+        this.miningGemChance = miningGemChance;
+    }
+
+    public double getMiningDoubleChance() {
+        return miningDoubleChance;
+    }
+
+    public void setMiningDoubleChance(double miningDoubleChance) {
+        this.miningDoubleChance = miningDoubleChance;
+    }
+
+    public double getFarmingFoodChance() {
+        return farmingFoodChance;
+    }
+
+    public void setFarmingFoodChance(double farmingFoodChance) {
+        this.farmingFoodChance = farmingFoodChance;
+    }
+
+    public double getFarmingDoubleChance() {
+        return farmingDoubleChance;
+    }
+
+    public void setFarmingDoubleChance(double farmingDoubleChance) {
+        this.farmingDoubleChance = farmingDoubleChance;
+    }
+
+    public double getExcavationRuneChance() {
+        return excavationRuneChance;
+    }
+
+    public void setExcavationRuneChance(double excavationRuneChance) {
+        this.excavationRuneChance = excavationRuneChance;
+    }
+
+    public double getExcavationDoubleChance() {
+        return excavationDoubleChance;
+    }
+
+    public void setExcavationDoubleChance(double excavationDoubleChance) {
+        this.excavationDoubleChance = excavationDoubleChance;
     }
 
     public MythicMob getMobToSpawn() {

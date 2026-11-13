@@ -64,8 +64,30 @@ public class Config {
             BloodMoon newBloodMoon = new BloodMoon(bloodMoon, bloodMoonMinDuration, chanceDivision, bloodMoonPosition,
                     weatherClear, spawnMob, mobArea, mobChance, mobsHealthMultiplier, playerDamageReceivedMultiplier,
                     extraDropRolls, bossBarMessage, mobs, totalWeight);
+
+            newBloodMoon.setFishingItemChance(getChance(newBloodMoon, "fishingItemChance"));
+            newBloodMoon.setFishingCreatureChance(getChance(newBloodMoon, "fishingCreatureChance"));
+            newBloodMoon.setFishingDoubleChance(getChance(newBloodMoon, "fishingDoubleChance"));
+            newBloodMoon.setWoodcuttingItemChance(getChance(newBloodMoon, "woodcuttingItemChance"));
+            newBloodMoon.setWoodcuttingCreatureChance(getChance(newBloodMoon, "woodcuttingCreatureChance"));
+            newBloodMoon.setWoodcuttingDoubleChance(getChance(newBloodMoon, "woodcuttingDoubleChance"));
+            newBloodMoon.setMiningGemChance(getChance(newBloodMoon, "miningGemChance"));
+            newBloodMoon.setMiningDoubleChance(getChance(newBloodMoon, "miningDoubleChance"));
+            newBloodMoon.setFarmingFoodChance(getChance(newBloodMoon, "farmingFoodChance"));
+            newBloodMoon.setFarmingDoubleChance(getChance(newBloodMoon, "farmingDoubleChance"));
+            newBloodMoon.setExcavationRuneChance(getChance(newBloodMoon, "excavationRuneChance"));
+            newBloodMoon.setExcavationDoubleChance(getChance(newBloodMoon, "excavationDoubleChance"));
+
             bloodMoons.put(newBloodMoon, weight);
         }
+    }
+
+    private double getChance(BloodMoon bloodMoon, String chance) {
+        if(config.contains("BloodMoons." + bloodMoon.getId() + ".chances." + chance)) {
+            return config.getDouble("BloodMoons." + bloodMoon.getId() + ".chances." + chance);
+        }
+
+        return 0;
     }
 
     private HashMap<MythicMob, Integer> loadMobs(String bloodmoon) {
