@@ -35,6 +35,7 @@ public class BloodMoon {
     private double fishingItemChance;
     private double fishingCreatureChance;
     private double fishingDoubleChance;
+    private double fishingTrophyChance;
     private double woodcuttingItemChance;
     private double woodcuttingCreatureChance;
     private double woodcuttingDoubleChance;
@@ -202,6 +203,14 @@ public class BloodMoon {
 
     public void setFishingDoubleChance(double fishingDoubleChance) {
         this.fishingDoubleChance = fishingDoubleChance;
+    }
+
+    public double getFishingTrophyChance() {
+        return fishingTrophyChance;
+    }
+
+    public void setFishingTrophyChance(double fishingTrophyChance) {
+        this.fishingTrophyChance = fishingTrophyChance;
     }
 
     public double getWoodcuttingItemChance() {

@@ -68,6 +68,7 @@ public class Config {
             newBloodMoon.setFishingItemChance(getChance(newBloodMoon, "fishingItemChance"));
             newBloodMoon.setFishingCreatureChance(getChance(newBloodMoon, "fishingCreatureChance"));
             newBloodMoon.setFishingDoubleChance(getChance(newBloodMoon, "fishingDoubleChance"));
+            newBloodMoon.setFishingTrophyChance(getChance(newBloodMoon, "fishingTrophyChance"));
             newBloodMoon.setWoodcuttingItemChance(getChance(newBloodMoon, "woodcuttingItemChance"));
             newBloodMoon.setWoodcuttingCreatureChance(getChance(newBloodMoon, "woodcuttingCreatureChance"));
             newBloodMoon.setWoodcuttingDoubleChance(getChance(newBloodMoon, "woodcuttingDoubleChance"));

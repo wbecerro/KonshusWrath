@@ -155,7 +155,7 @@ public class Utilities {
     }
 
     public void activateChanceBoosts(Player player, BloodMoon bloodMoon) {
-        wbe.acuaticLostWealth.util.Utilities utilitiesFishing = new wbe.acuaticLostWealth.util.Utilities(AcuaticLostWealth.getPlugin(AcuaticLostWealth.class));
+        wbe.acuaticLostWealth.util.Utilities utilitiesFishing = AcuaticLostWealth.utilities;
         wbe.yggdrasilsBark.utils.Utilities utilitiesWoodcutting = YggdrasilsBark.utilities;
         wbe.tartarusRiches.utils.Utilities utilitiesMining = TartarusRiches.utilities;
         wbe.demetersTeachings.utils.Utilities utilitiesFarming = DemetersTeachings.utilities;
@@ -164,6 +164,7 @@ public class Utilities {
         utilitiesFishing.addChanceToPlayer(player, bloodMoon.getFishingItemChance(), 0, "");
         utilitiesFishing.addChanceToPlayer(player, bloodMoon.getFishingCreatureChance(), 1, "");
         utilitiesFishing.addChanceToPlayer(player, bloodMoon.getFishingDoubleChance(), 2, "");
+        utilitiesFishing.addChanceToPlayer(player, bloodMoon.getFishingTrophyChance(), 4, "");
 
         utilitiesWoodcutting.addChanceToPlayer(player, bloodMoon.getWoodcuttingItemChance(), 0, "");
         utilitiesWoodcutting.addChanceToPlayer(player, bloodMoon.getWoodcuttingCreatureChance(), 1, "");
@@ -180,7 +181,7 @@ public class Utilities {
     }
 
     public void deactivateChanceBoosts(Player player, BloodMoon bloodMoon) {
-        wbe.acuaticLostWealth.util.Utilities utilitiesFishing = new wbe.acuaticLostWealth.util.Utilities(AcuaticLostWealth.getPlugin(AcuaticLostWealth.class));
+        wbe.acuaticLostWealth.util.Utilities utilitiesFishing = AcuaticLostWealth.utilities;
         wbe.yggdrasilsBark.utils.Utilities utilitiesWoodcutting = YggdrasilsBark.utilities;
         wbe.tartarusRiches.utils.Utilities utilitiesMining = TartarusRiches.utilities;
         wbe.demetersTeachings.utils.Utilities utilitiesFarming = DemetersTeachings.utilities;
@@ -189,6 +190,7 @@ public class Utilities {
         utilitiesFishing.removeChanceFromPlayer(player, bloodMoon.getFishingItemChance(), 0, "");
         utilitiesFishing.removeChanceFromPlayer(player, bloodMoon.getFishingCreatureChance(), 1, "");
         utilitiesFishing.removeChanceFromPlayer(player, bloodMoon.getFishingDoubleChance(), 2, "");
+        utilitiesFishing.removeChanceFromPlayer(player, bloodMoon.getFishingTrophyChance(), 4, "");
 
         utilitiesWoodcutting.removeChanceFromPlayer(player, bloodMoon.getWoodcuttingItemChance(), 0, "");
         utilitiesWoodcutting.removeChanceFromPlayer(player, bloodMoon.getWoodcuttingCreatureChance(), 1, "");
